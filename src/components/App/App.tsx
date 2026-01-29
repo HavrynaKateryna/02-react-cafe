@@ -6,7 +6,7 @@ import VoteOptions from "../VoteOptions/VoteOptions";
 import VoteStats from "../VoteStats/VoteStats";
 import Notification from "../Notification/Notification";
 
-import {
+import type {
   Votes,
   VoteType,
 } from "../../types/votes";
